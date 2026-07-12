@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoSphere | Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/dashboard.css" />
+</head>
+<body> 
+  <div class="app-shell d-flex">
+    <aside class="sidebar bg-dark text-white d-flex flex-column">
+      <div class="sidebar-brand px-4 py-4">
+        <img src="assets/images/logo.svg" alt="EcoSphere" class="logo" />
+        <div>
+          <h5 class="mb-0">EcoSphere</h5>
+          <small class="text-secondary">ESG Management</small>
+        </div>
+      </div>
+      <nav class="nav flex-column px-3">
+        <a href="dashboard.html" class="nav-link active"><i class="bi bi-speedometer2 me-2"></i> Dashboard</a>
+        <a href="environment.html" class="nav-link"><i class="bi bi-tree-fill me-2"></i> Environmental</a>
+        <a href="social.html" class="nav-link"><i class="bi bi-people-fill me-2"></i> Social</a>
+        <a href="governance.html" class="nav-link"><i class="bi bi-shield-lock-fill me-2"></i> Governance</a>
+        <a href="gamification.html" class="nav-link"><i class="bi bi-trophy-fill me-2"></i> Gamification</a>
+        <a href="reports.html" class="nav-link"><i class="bi bi-file-earmark-bar-graph-fill me-2"></i> Reports</a>
+        <a href="profile.html" class="nav-link"><i class="bi bi-person-circle me-2"></i> Profile</a>
+        <a href="index.html" class="nav-link mt-auto text-danger"><i class="bi bi-box-arrow-right me-2"></i> Logout</a>
+      </nav>
+    </aside>
+
+    <div class="main-content flex-grow-1">
+      <header class="topbar d-flex align-items-center justify-content-between px-4 py-3 border-bottom shadow-sm">
+        <div class="topbar-left d-flex align-items-center gap-3">
+          <div class="search-box input-group shadow-sm">
+            <span class="input-group-text border-0"><i class="bi bi-search"></i></span>
+            <input class="form-control border-0" type="search" placeholder="Search projects, reports, teams" />
+          </div>
+          <button class="btn btn-outline-secondary btn-sm px-3"><i class="bi bi-bell"></i><span class="badge bg-success ms-2">4</span></button>
+        </div>
+        <div class="topbar-right d-flex align-items-center gap-3">
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-moon-stars"></i></button>
+          <div class="profile-dropdown d-flex align-items-center gap-2">
+            <img src="assets/images/avatar.svg" alt="User Avatar" class="avatar" />
+            <div>
+              <div class="fw-bold">Maya Green</div>
+              <small class="text-muted">Sustainability Manager</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="content p-4">
+        <div class="d-flex align-items-start justify-content-between mb-4 gap-3 flex-wrap">
+          <div>
+            <h2 class="section-title">Executive ESG Dashboard</h2>
+            <p class="text-muted">Review carbon insights, CSR momentum, governance health, and team performance.</p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="btn btn-outline-success"><i class="bi bi-download"></i> Export Summary</button>
+            <button class="btn btn-success"><i class="bi bi-plus-lg"></i> Generate Report</button>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-xl-3">
+            <div class="info-card p-4 shadow-sm rounded-4 border-top border-success border-3">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="badge bg-success">Overall ESG</span>
+                <i class="bi bi-graph-up-arrow text-success fs-4"></i>
+              </div>
+              <h3 class="display-6">82.2</h3>
+              <p class="text-muted">Enterprise score across all departments.</p>
+            </div>
+          </div>
+          <div class="col-12 col-xl-3">
+            <div class="info-card p-4 shadow-sm rounded-4 border-top border-primary border-3">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="badge bg-primary">Environmental</span>
+                <i class="bi bi-droplet-half text-primary fs-4"></i>
+              </div>
+              <h3 class="display-6">84</h3>
+              <p class="text-muted">Carbon and sustainability goal progress.</p>
+            </div>
+          </div>
+          <div class="col-12 col-xl-3">
+            <div class="info-card p-4 shadow-sm rounded-4 border-top border-info border-3">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="badge bg-info text-dark">Social</span>
+                <i class="bi bi-people-fill text-info fs-4"></i>
+              </div>
+              <h3 class="display-6">90</h3>
+              <p class="text-muted">Employee CSR participation health.</p>
+            </div>
+          </div>
+          <div class="col-12 col-xl-3">
+            <div class="info-card p-4 shadow-sm rounded-4 border-top border-warning border-3">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="badge bg-warning text-dark">Governance</span>
+                <i class="bi bi-shield-check text-warning fs-4"></i>
+              </div>
+              <h3 class="display-6">72</h3>
+              <p class="text-muted">Audit compliance and policy adherence.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-1">
+          <div class="col-12 col-xxl-8">
+            <div class="chart-card p-4 shadow-sm rounded-4">
+              <div class="d-flex align-items-center justify-content-between mb-4">
+                <div>
+                  <h4 class="mb-1">Carbon Emission Trend</h4>
+                  <small class="text-muted">Monthly emission performance for the enterprise.</small>
+                </div>
+                <button class="btn btn-outline-secondary btn-sm">Last 6 Months</button>
+              </div>
+              <canvas id="carbonTrendChart" height="180"></canvas>
+            </div>
+          </div>
+
+          <div class="col-12 col-xxl-4">
+            <div class="chart-card p-4 shadow-sm rounded-4">
+              <div class="d-flex align-items-center justify-content-between mb-4">
+                <div>
+                  <h4 class="mb-1">Department Score</h4>
+                  <small class="text-muted">ESG rank by department.</small>
+                </div>
+                <span class="badge bg-secondary">Live</span>
+              </div>
+              <canvas id="deptScoreChart" height="250"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-1">
+          <div class="col-12 col-xl-4">
+            <div class="list-card p-4 shadow-sm rounded-4">
+              <div class="d-flex align-items-center justify-content-between mb-4">
+                <h5>Leaderboard</h5>
+                <span class="badge bg-success">Top 5</span>
+              </div>
+              <div class="leaderboard-list">
+                <div class="leaderboard-item d-flex align-items-center justify-content-between py-3 border-bottom">
+                  <div><strong>Raj Kumar</strong><div class="text-muted">Engineering - 890 XP</div></div>
+                  <span class="badge bg-success rounded-pill">Planet Hero</span>
+                </div>
+                <div class="leaderboard-item d-flex align-items-center justify-content-between py-3 border-bottom">
+                  <div><strong>Priya Nair</strong><div class="text-muted">HR - 760 XP</div></div>
+                  <span class="badge bg-primary rounded-pill">Earth Guardian</span>
+                </div>
+                <div class="leaderboard-item d-flex align-items-center justify-content-between py-3 border-bottom">
+                  <div><strong>Aman Verma</strong><div class="text-muted">Manufacturing - 620 XP</div></div>
+                  <span class="badge bg-warning rounded-pill">Green Warrior</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-xl-4">
+            <div class="list-card p-4 shadow-sm rounded-4">
+              <div class="d-flex align-items-center justify-content-between mb-4">
+                <h5>Recent Activities</h5>
+                <span class="text-muted">Live updates</span>
+              </div>
+              <ul class="activity-list list-unstyled mb-0">
+                <li><i class="bi bi-arrow-up-right-circle-fill text-success"></i> Raj completed Beach Cleanup challenge.</li>
+                <li><i class="bi bi-arrow-up-right-circle-fill text-success"></i> Carbon transaction added for Manufacturing.</li>
+                <li><i class="bi bi-arrow-up-right-circle-fill text-success"></i> Policy acceptance rate reached 94%.</li>
+                <li><i class="bi bi-arrow-up-right-circle-fill text-success"></i> Three governance issues moved to review.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-xl-4">
+            <div class="list-card p-4 shadow-sm rounded-4">
+              <div class="d-flex align-items-center justify-content-between mb-4">
+                <h5>Quick Actions</h5>
+                <button class="btn btn-sm btn-outline-success">Create</button>
+              </div>
+              <div class="d-grid gap-3">
+                <button class="btn btn-outline-light border rounded-4 text-start py-3"><strong>Generate Report</strong><br><small class="text-muted">Export ESG analytics</small></button>
+                <button class="btn btn-outline-light border rounded-4 text-start py-3"><strong>Create Challenge</strong><br><small class="text-muted">Launch gamification activity</small></button>
+                <button class="btn btn-outline-light border rounded-4 text-start py-3"><strong>Add CSR Activity</strong><br><small class="text-muted">Invite team participation</small></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

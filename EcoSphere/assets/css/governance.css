@@ -1,0 +1,13 @@
+.timeline-card .timeline-item {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.list-group-item {
+  border: 1px solid rgba(22, 36, 59, 0.08);
+}
+
+.table-card .badge {
+  font-size: 0.85rem;
+}

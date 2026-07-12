@@ -1,0 +1,103 @@
+.login-page {
+  min-height: 100vh;
+}
+
+.left-panel {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #020813 0%, #0f1a31 100%);
+}
+
+.left-panel h1,
+.left-panel p,
+.left-panel li,
+.left-panel small {
+  color: #e7eefc;
+}
+
+.login-card {
+  max-width: 560px;
+  background: rgba(10, 19, 35, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.login-card h2,
+.login-card h3 {
+  color: #f8fafc;
+}
+
+.login-card .form-floating .form-control,
+.login-card .form-check-input {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.login-card .form-floating .form-control:focus,
+.login-card .form-floating .form-control:focus-visible {
+  box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.30);
+}
+
+.login-card .form-floating label {
+  color: #a6b8d9;
+}
+
+.login-card .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.login-card .btn-success {
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #22d3ee, #0ea5e9);
+  border: none;
+}
+
+.login-card .btn-outline-light {
+  border-radius: 1rem;
+}
+
+.login-card .auth-toggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.login-card .auth-toggle button {
+  flex: 1;
+}
+
+.login-card .auth-toggle button.active {
+  background: rgba(56, 189, 248, 0.16);
+  color: #f8fafc;
+}
+
+.login-card .auth-panel {
+  display: none;
+}
+
+.login-card .auth-panel.active {
+  display: block;
+}
+
+.login-card .text-muted {
+  color: #8da3c0 !important;
+}
+
+.right-panel {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 991px) {
+  .left-panel,
+  .right-panel {
+    min-height: auto;
+  }
+
+  .left-panel {
+    padding: 3rem 2rem;
+  }
+
+  .right-panel {
+    padding: 3rem 2rem;
+  }
+}

@@ -1,0 +1,23 @@
+.leaderboard-item {
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.leaderboard-item strong {
+  display: block;
+  color: var(--text-primary);
+}
+
+.activity-list li {
+  color: var(--text-primary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.activity-list li i {
+  margin-right: 0.75rem;
+  color: #38bdf8;
+}
+
+.list-card .btn {
+  min-width: 110px;
+}

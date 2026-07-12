@@ -1,0 +1,14 @@
+.chart-card canvas {
+  max-height: 340px;
+}
+
+.info-card h5,
+.chart-card h4,
+.table-card h4 {
+  font-weight: 700;
+}
+
+.table-card table th,
+.table-card table td {
+  vertical-align: middle;
+}

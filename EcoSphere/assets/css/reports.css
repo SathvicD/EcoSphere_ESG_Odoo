@@ -1,0 +1,12 @@
+.table-card table th,
+.table-card table td {
+  vertical-align: middle;
+}
+
+.chart-card canvas {
+  max-height: 260px;
+}
+
+.table-card .badge {
+  font-size: 0.85rem;
+}

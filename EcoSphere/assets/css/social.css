@@ -1,0 +1,12 @@
+.chart-card canvas {
+  max-height: 260px;
+}
+
+.table-card .badge {
+  font-size: 0.85rem;
+}
+
+.list-group-item {
+  border: 1px solid rgba(22, 36, 59, 0.08);
+  border-radius: 1rem;
+}
