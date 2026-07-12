@@ -1,0 +1,30 @@
+/* EcoSphere - Responsive Enhancements */
+
+/* Mobile sidebar overlay behavior */
+@media (max-width: 767.98px){
+  .sidebar{
+    transform: translateX(-105%);
+  }
+  .sidebar.show{
+    transform: translateX(0);
+  }
+  .main{
+    margin-left:0;
+    width:100%;
+  }
+  .topbar{
+    padding: 10px 12px;
+  }
+  .search{
+    display:none;
+  }
+  .page{
+    padding: 16px 12px 48px;
+  }
+}
+
+/* Sidebar items scale */
+@media (max-width: 991.98px){
+  .search input{ padding-left: 42px; }
+}
+

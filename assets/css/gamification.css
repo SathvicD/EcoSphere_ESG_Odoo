@@ -1,0 +1,30 @@
+/* EcoSphere - Gamification Page */
+
+.badge-deck{
+  width: 140px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  padding: 12px;
+  background: rgba(255,255,255,.30);
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+body.theme-dark .badge-deck{ background: rgba(17,24,39,.50); }
+.badge-deck i{ font-size: 20px; color: var(--primary); }
+.badge-deck div{ font-weight: 800; font-size: 12px; color: var(--text); }
+
+.rank{
+  width:28px; height:28px;
+  border-radius:12px;
+  display:grid; place-items:center;
+  font-weight:900;
+  border:1px solid var(--border);
+}
+
+.challenge-card{ border-radius: 20px; border:1px solid var(--border); }
+
+.reward-item{ border-radius: 20px; border:1px solid var(--border); }
+
+canvas{ width: 100% !important; height: 100% !important; }
+

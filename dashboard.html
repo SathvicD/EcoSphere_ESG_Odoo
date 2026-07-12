@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en" class="h-100">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoSphere | Dashboard</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/dashboard.css" />
+</head>
+<body class="theme-light">
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">🌿</div>
+          <div class="brand-title">
+            <strong>EcoSphere</strong>
+            <span>ESG Management</span>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="active" href="dashboard.html" data-nav="dashboard">
+            <span class="nav-icon"><i class="bi bi-speedometer2"></i></span>
+            Dashboard
+          </a>
+          <a href="environment.html" data-nav="environment">
+            <span class="nav-icon"><i class="bi bi-droplet-half"></i></span>
+            Environmental
+          </a>
+          <a href="social.html" data-nav="social">
+            <span class="nav-icon"><i class="bi bi-people"></i></span>
+            Social
+          </a>
+          <a href="governance.html" data-nav="governance">
+            <span class="nav-icon"><i class="bi bi-shield-lock"></i></span>
+            Governance
+          </a>
+          <a href="gamification.html" data-nav="gamification">
+            <span class="nav-icon"><i class="bi bi-trophy"></i></span>
+            Gamification
+          </a>
+          <a href="reports.html" data-nav="reports">
+            <span class="nav-icon"><i class="bi bi-file-earmark-text"></i></span>
+            Reports
+          </a>
+          <a href="profile.html" data-nav="profile">
+            <span class="nav-icon"><i class="bi bi-person-badge"></i></span>
+            Profile
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a href="#" class="text-decoration-none">
+            <span class="d-flex align-items-center gap-2">
+              <span class="nav-icon" style="width:34px;height:34px"><i class="bi bi-box-arrow-right"></i></span>
+              <span>Logout</span>
+            </span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="company">
+            <div class="small-logo" aria-hidden="true"></div>
+            <div class="company-text">
+              <strong>Northwind ESG</strong>
+              <span>Operational overview</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            <i class="bi bi-bell"></i>
+          </button>
+
+          <div class="search">
+            <i class="bi bi-search search-icon"></i>
+            <input type="search" class="form-control" placeholder="Search reports, policies, activities..." />
+          </div>
+
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+
+          <div class="dropdown">
+            <button class="btn btn-soft d-flex align-items-center gap-2 dropdown-toggle" data-bs-toggle="dropdown">
+              <i class="bi bi-person-circle"></i>
+              <span class="d-none d-md-inline">A. Johnson</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+              <li><a class="dropdown-item" href="reports.html">Exports</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Sign out</a></li>
+            </ul>
+          </div>
+
+          <div class="ms-2">
+            <div class="rounded-circle" style="width:40px;height:40px; border:1px solid var(--border); background: rgba(255,255,255,.35); display:grid; place-items:center;">
+              <i class="bi bi-person-fill" style="color: var(--primary)"></i>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="page">
+        <div class="page-header">
+          <div>
+            <h1>ESG Analytics</h1>
+            <p>Actionable insights for environmental, social and governance performance.</p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap justify-content-end">
+            <button class="btn btn-soft"><i class="bi bi-download me-2"></i>Export</button>
+            <button class="btn btn-eco"><i class="bi bi-plus-lg me-2"></i>Create</button>
+          </div>
+        </div>
+
+        <!-- KPI Row -->
+        <div class="grid" style="grid-template-columns: repeat(4, minmax(0,1fr));">
+          <div class="card glass kpi">
+            <div>
+              <div class="label">Overall ESG Score</div>
+              <div class="value"><span class="counter" data-count="84">0</span><span style="font-size:14px; font-weight:800">/100</span></div>
+              <div class="mt-2 small text-muted">+4.2% QoQ</div>
+            </div>
+            <div class="text-end">
+              <div class="badge"><i class="bi bi-graph-up-arrow me-1" style="color: var(--primary)"></i>Strong</div>
+              <div class="mt-3" style="width:46px;height:46px; border-radius:16px; border:1px solid var(--border); display:grid; place-items:center; background: rgba(32,201,151,.12)">
+                <i class="bi bi-leaf-fill" style="color: var(--primary)"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass kpi">
+            <div>
+              <div class="label">Environmental Score</div>
+              <div class="value"><span class="counter" data-count="78">0</span><span style="font-size:14px; font-weight:800">/100</span></div>
+              <div class="mt-2 small text-muted">Carbon intensity improved</div>
+            </div>
+            <div class="text-end">
+              <div class="badge"><i class="bi bi-thermometer-snow me-1" style="color: var(--secondary)"></i>On track</div>
+              <div class="mt-3" style="width:46px;height:46px; border-radius:16px; border:1px solid var(--border); display:grid; place-items:center; background: rgba(13,110,253,.10)">
+                <i class="bi bi-water"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass kpi">
+            <div>
+              <div class="label">Social Score</div>
+              <div class="value"><span class="counter" data-count="89">0</span><span style="font-size:14px; font-weight:800">/100</span></div>
+              <div class="mt-2 small text-muted">Training completion rising</div>
+            </div>
+            <div class="text-end">
+              <div class="badge"><i class="bi bi-emoji-smile me-1" style="color: var(--blue)"></i>Excellent</div>
+              <div class="mt-3" style="width:46px;height:46px; border-radius:16px; border:1px solid var(--border); display:grid; place-items:center; background: rgba(32,201,151,.10)">
+                <i class="bi bi-people-fill" style="color: var(--secondary)"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass kpi">
+            <div>
+              <div class="label">Governance Score</div>
+              <div class="value"><span class="counter" data-count="81">0</span><span style="font-size:14px; font-weight:800">/100</span></div>
+              <div class="mt-2 small text-muted">Audit findings reduced</div>
+            </div>
+            <div class="text-end">
+              <div class="badge"><i class="bi bi-shield-check me-1" style="color: var(--primary)"></i>Compliant</div>
+              <div class="mt-3" style="width:46px;height:46px; border-radius:16px; border:1px solid var(--border); display:grid; place-items:center; background: rgba(25,135,84,.10)">
+                <i class="bi bi-shield-lock-fill" style="color: var(--primary)"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Charts Row -->
+        <div class="grid mt-3" style="grid-template-columns: 1.55fr 1fr;">
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+              <div>
+                <div class="small text-muted fw-bold">Carbon Emission Trend</div>
+                <div class="fw-bold" style="font-size:16px">Scope 1 + 2 (Monthly)</div>
+              </div>
+              <div class="badge"><i class="bi bi-arrow-down-right text-success me-1"></i>Lower is better</div>
+            </div>
+            <div style="height:270px;">
+              <canvas id="carbonTrend"></canvas>
+            </div>
+          </div>
+
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+              <div>
+                <div class="small text-muted fw-bold">Department Score</div>
+                <div class="fw-bold" style="font-size:16px">ESG performance mix</div>
+              </div>
+              <div class="badge"><i class="bi bi-lightning-charge-fill" style="color: var(--secondary)"></i>Live</div>
+            </div>
+            <div class="d-flex gap-3 align-items-center">
+              <div style="width: 190px; height: 190px;">
+                <canvas id="deptDoughnut"></canvas>
+              </div>
+              <div class="flex-grow-1">
+                <div class="small text-muted">Top departments</div>
+                <div class="mt-2 leaderboard-list" id="deptLeaderboard">
+                  <div class="d-flex justify-content-between align-items-center py-2 border-bottom" style="border-color: var(--border)">
+                    <div class="d-flex align-items-center gap-2"><span class="dot" style="background: rgba(25,135,84,.9)"></span>Operations</div>
+                    <div class="fw-bold">92</div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center py-2 border-bottom" style="border-color: var(--border)">
+                    <div class="d-flex align-items-center gap-2"><span class="dot" style="background: rgba(32,201,151,.9)"></span>People</div>
+                    <div class="fw-bold">88</div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center py-2">
+                    <div class="d-flex align-items-center gap-2"><span class="dot" style="background: rgba(13,110,253,.85)"></span>Finance</div>
+                    <div class="fw-bold">84</div>
+                  </div>
+                </div>
+                <div class="text-muted small mt-3">Updated 5 minutes ago</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Grid -->
+        <div class="grid mt-3" style="grid-template-columns: 1fr 1fr 1fr;">
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Leaderboard</div>
+                <div class="fw-bold" style="font-size:16px">Department momentum</div>
+              </div>
+              <span class="badge"><i class="bi bi-trophy-fill me-1" style="color: var(--warning)"></i>Weekly</span>
+            </div>
+            <div class="mt-2">
+              <div class="d-flex align-items-center justify-content-between py-2 border-bottom" style="border-color: var(--border)">
+                <div class="d-flex align-items-center gap-2"><span class="rank" style="background: rgba(25,135,84,.14); color: var(--primary)">1</span>Operations</div>
+                <div class="fw-bold">+12 XP</div>
+              </div>
+              <div class="d-flex align-items-center justify-content-between py-2 border-bottom" style="border-color: var(--border)">
+                <div class="d-flex align-items-center gap-2"><span class="rank" style="background: rgba(32,201,151,.14); color: var(--secondary)">2</span>People</div>
+                <div class="fw-bold">+9 XP</div>
+              </div>
+              <div class="d-flex align-items-center justify-content-between py-2">
+                <div class="d-flex align-items-center gap-2"><span class="rank" style="background: rgba(13,110,253,.12); color: var(--blue)">3</span>Finance</div>
+                <div class="fw-bold">+7 XP</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Recent Activities</div>
+                <div class="fw-bold" style="font-size:16px">Teams & actions</div>
+              </div>
+              <button class="btn btn-soft btn-sm" onclick="window.location.href='environment.html'">View <i class="bi bi-arrow-right ms-1"></i></button>
+            </div>
+            <div class="mt-2 activity-list" id="activityList">
+              <div class="activity-item">
+                <div class="a-icon" style="background: rgba(32,201,151,.12); color: var(--secondary)"><i class="bi bi-recycle"></i></div>
+                <div>
+                  <div class="fw-bold">Waste diversion plan</div>
+                  <div class="text-muted small">Operations updated targets for Q3</div>
+                </div>
+                <div class="text-muted small">2h</div>
+              </div>
+              <div class="activity-item">
+                <div class="a-icon" style="background: rgba(13,110,253,.10); color: var(--blue)"><i class="bi bi-person-check"></i></div>
+                <div>
+                  <div class="fw-bold">Training completed</div>
+                  <div class="text-muted small">Cyber & ESG awareness finished by 216 employees</div>
+                </div>
+                <div class="text-muted small">5h</div>
+              </div>
+              <div class="activity-item">
+                <div class="a-icon" style="background: rgba(25,135,84,.12); color: var(--primary)"><i class="bi bi-shield-check"></i></div>
+                <div>
+                  <div class="fw-bold">Audit closed</div>
+                  <div class="text-muted small">Governance review marked 3 findings as resolved</div>
+                </div>
+                <div class="text-muted small">1d</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Notifications</div>
+                <div class="fw-bold" style="font-size:16px">What needs attention</div>
+              </div>
+              <span class="badge"><i class="bi bi-exclamation-triangle me-1" style="color: var(--warning)"></i>3</span>
+            </div>
+            <div class="mt-2">
+              <div class="notif-item">
+                <div class="notif-badge" style="background: rgba(255,193,7,.18); color: var(--warning)"><i class="bi bi-clock"></i></div>
+                <div>
+                  <div class="fw-bold">Monthly emission factor review</div>
+                  <div class="text-muted small">Due in 4 days</div>
+                </div>
+              </div>
+              <div class="notif-item">
+                <div class="notif-badge" style="background: rgba(25,135,84,.14); color: var(--primary)"><i class="bi bi-check2-circle"></i></div>
+                <div>
+                  <div class="fw-bold">CSR activity verified</div>
+                  <div class="text-muted small">Volunteer hours updated</div>
+                </div>
+              </div>
+              <div class="notif-item">
+                <div class="notif-badge" style="background: rgba(220,53,69,.14); color: var(--danger)"><i class="bi bi-bug"></i></div>
+                <div>
+                  <div class="fw-bold">Policy evidence missing</div>
+                  <div class="text-muted small">One document pending upload</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid mt-3" style="grid-template-columns: 1.2fr 1fr;">
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Quick Actions</div>
+                <div class="fw-bold" style="font-size:16px">Move faster, stay compliant</div>
+              </div>
+              <span class="badge"><i class="bi bi-lightning-fill me-1" style="color: var(--secondary)"></i>Smart</span>
+            </div>
+            <div class="row g-2 mt-2">
+              <div class="col-md-4">
+                <button class="btn btn-eco w-100" onclick="alert('Report generation queued (demo).')">Generate Report</button>
+              </div>
+              <div class="col-md-4">
+                <button class="btn btn-soft w-100" onclick="alert('Challenge created (demo).')"><i class="bi bi-flag me-2"></i>Create Challenge</button>
+              </div>
+              <div class="col-md-4">
+                <button class="btn btn-soft w-100" onclick="alert('CSR Activity added (demo).')"><i class="bi bi-heart-fill me-2" style="color: var(--primary)"></i>Add CSR Activity</button>
+              </div>
+            </div>
+            <div class="mt-3 text-muted small">Tip: Use filters in Reports to generate ISO & GRI aligned exports.</div>
+          </div>
+
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Sustainability Snapshot</div>
+                <div class="fw-bold" style="font-size:16px">Progress towards targets</div>
+              </div>
+              <button class="btn btn-soft btn-sm" onclick="window.location.href='environment.html'">Environment <i class="bi bi-arrow-right ms-1"></i></button>
+            </div>
+
+            <div class="mt-3">
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="fw-bold">Carbon Reduction</div>
+                <div class="text-muted small">62%</div>
+              </div>
+              <div class="progress mt-2"><div class="bar" style="width:62%"></div></div>
+
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <div class="fw-bold">Training Completion</div>
+                <div class="text-muted small">78%</div>
+              </div>
+              <div class="progress mt-2"><div class="bar" style="width:78%"></div></div>
+
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <div class="fw-bold">Audit Closure Rate</div>
+                <div class="text-muted small">71%</div>
+              </div>
+              <div class="progress mt-2"><div class="bar" style="width:71%"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <script src="assets/js/dashboard.js"></script>
+  <script>
+    // Shared nav highlight + theme toggle
+    const sidebar = document.getElementById('sidebar');
+    const hamburger = document.getElementById('hamburger');
+    if(hamburger){
+      hamburger.addEventListener('click', ()=> sidebar.classList.toggle('show'));
+    }
+
+    // Close sidebar when clicking outside (mobile)
+    document.addEventListener('click', (e)=>{
+      if(window.innerWidth <= 767.98 && sidebar.classList.contains('show')){
+        if(!sidebar.contains(e.target) && !hamburger.contains(e.target)) sidebar.classList.remove('show');
+      }
+    });
+
+    const saved = localStorage.getItem('ecos_theme');
+    if(saved === 'dark'){
+      document.body.classList.remove('theme-light');
+      document.body.classList.add('theme-dark');
+    }
+
+    const themeToggle = document.getElementById('themeToggle');
+    if(themeToggle){
+      themeToggle.addEventListener('click', ()=>{
+        const isDark = document.body.classList.toggle('theme-dark');
+        document.body.classList.toggle('theme-light', !isDark);
+        localStorage.setItem('ecos_theme', isDark ? 'dark' : 'light');
+      });
+    }
+
+    // Reveal animations
+    const revealEls = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries)=>{
+      for(const ent of entries){
+        if(ent.isIntersecting){ ent.target.classList.add('in'); obs.unobserve(ent.target);} 
+      }
+    }, {threshold: .15});
+    revealEls.forEach(el=>obs.observe(el));
+  </script>
+</body>
+</html>
+

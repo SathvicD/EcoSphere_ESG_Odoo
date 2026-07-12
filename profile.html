@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en" class="h-100">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoSphere | Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/profile.css" />
+</head>
+<body class="theme-light">
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">🌿</div>
+          <div class="brand-title">
+            <strong>EcoSphere</strong>
+            <span>ESG Management</span>
+          </div>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <a href="dashboard.html" data-nav="dashboard"><span class="nav-icon"><i class="bi bi-speedometer2"></i></span>Dashboard</a>
+          <a href="environment.html" data-nav="environment"><span class="nav-icon"><i class="bi bi-droplet-half"></i></span>Environmental</a>
+          <a href="social.html" data-nav="social"><span class="nav-icon"><i class="bi bi-people"></i></span>Social</a>
+          <a href="governance.html" data-nav="governance"><span class="nav-icon"><i class="bi bi-shield-lock"></i></span>Governance</a>
+          <a href="gamification.html" data-nav="gamification"><span class="nav-icon"><i class="bi bi-trophy"></i></span>Gamification</a>
+          <a href="reports.html" data-nav="reports"><span class="nav-icon"><i class="bi bi-file-earmark-text"></i></span>Reports</a>
+          <a class="active" href="profile.html" data-nav="profile"><span class="nav-icon"><i class="bi bi-person-badge"></i></span>Profile</a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="#" class="text-decoration-none">
+            <span class="d-flex align-items-center gap-2">
+              <span class="nav-icon" style="width:34px;height:34px"><i class="bi bi-box-arrow-right"></i></span>
+              <span>Logout</span>
+            </span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="bi bi-list"></i></button>
+          <div class="company">
+            <div class="small-logo" aria-hidden="true"></div>
+            <div class="company-text">
+              <strong>Northwind ESG</strong>
+              <span>Employee profile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+          <div class="search">
+            <i class="bi bi-search search-icon"></i>
+            <input type="search" class="form-control" placeholder="Search achievements, certificates..." />
+          </div>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode"><i class="bi bi-moon-stars-fill"></i></button>
+          <div class="dropdown">
+            <button class="btn btn-soft d-flex align-items-center gap-2 dropdown-toggle" data-bs-toggle="dropdown"><i class="bi bi-person-circle"></i><span class="d-none d-md-inline">A. Johnson</span></button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+              <li><a class="dropdown-item" href="reports.html">Exports</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Sign out</a></li>
+            </ul>
+          </div>
+          <div class="ms-2">
+            <div class="rounded-circle" style="width:40px;height:40px; border:1px solid var(--border); background: rgba(255,255,255,.35); display:grid; place-items:center;">
+              <i class="bi bi-person-fill" style="color: var(--primary)"></i>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="page">
+        <div class="page-header">
+          <div>
+            <h1>Profile</h1>
+            <p>Personal information, ESG progress, achievements and recent activity.</p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap justify-content-end">
+            <button class="btn btn-soft" onclick="alert('Edit profile panel opened (demo).')"><i class="bi bi-pencil-square me-2"></i>Edit Profile</button>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 1.1fr 0.9fr;">
+          <div class="card glass p-3">
+            <div class="d-flex align-items-start justify-content-between gap-3">
+              <div class="d-flex gap-3">
+                <div class="avatar" aria-hidden="true">
+                  <img src="assets/images/avatar.png" alt="Employee photo" onerror="this.style.display='none';" />
+                  <div class="avatar-fallback"><i class="bi bi-person-fill" style="color: var(--primary)"></i></div>
+                </div>
+                <div>
+                  <div class="fw-bold" style="font-size:20px">A. Johnson</div>
+                  <div class="text-muted small">ESG Program Lead • Northwind ESG</div>
+                  <div class="mt-2 d-flex gap-2 flex-wrap">
+                    <span class="badge bg-primary bg-opacity-10 text-primary border"><i class="bi bi-badge-cc-fill me-1"></i>Certified</span>
+                    <span class="badge bg-success bg-opacity-10 text-success border"><i class="bi bi-shield-check me-1"></i>Compliant</span>
+                  </div>
+                </div>
+              </div>
+              <div class="text-end">
+                <div class="small text-muted fw-bold">XP</div>
+                <div class="fw-bold" style="font-size:28px"><span class="counter" data-count="1420">0</span><span style="font-size:14px; font-weight:900"> XP</span></div>
+              </div>
+            </div>
+
+            <div class="row g-3 mt-3">
+              <div class="col-md-6">
+                <div class="text-muted small fw-bold">Department</div>
+                <div class="fw-bold">Governance & Reporting</div>
+              </div>
+              <div class="col-md-6">
+                <div class="text-muted small fw-bold">Designation</div>
+                <div class="fw-bold">Program Lead</div>
+              </div>
+              <div class="col-md-6">
+                <div class="text-muted small fw-bold">Email</div>
+                <div class="fw-bold">a.johnson@northwind.com</div>
+              </div>
+              <div class="col-md-6">
+                <div class="text-muted small fw-bold">Phone</div>
+                <div class="fw-bold">+1 (555) 013-2048</div>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="fw-bold">ESG Progress</div>
+                <div class="text-muted small">82%</div>
+              </div>
+              <div class="progress mt-2"><div class="bar" style="width:82%"></div></div>
+              <div class="d-flex gap-2 flex-wrap mt-3">
+                <div class="glass p-2 rounded-3" style="border:1px solid var(--border)"><div class="small text-muted fw-bold">Badges</div><div class="fw-bold"><span class="counter" data-count="9">0</span></div></div>
+                <div class="glass p-2 rounded-3" style="border:1px solid var(--border)"><div class="small text-muted fw-bold">Rewards</div><div class="fw-bold"><span class="counter" data-count="3">0</span></div></div>
+                <div class="glass p-2 rounded-3" style="border:1px solid var(--border)"><div class="small text-muted fw-bold">Badges Earned</div><div class="fw-bold"><span class="counter" data-count="24">0</span></div></div>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted fw-bold">Recent Activities</div>
+                  <div class="fw-bold" style="font-size:16px">Actions you performed</div>
+                </div>
+              </div>
+
+              <div class="activity-list mt-2">
+                <div class="activity-item">
+                  <div class="a-icon" style="background: rgba(32,201,151,.12); color: var(--secondary)"><i class="bi bi-file-earmark-text"></i></div>
+                  <div>
+                    <div class="fw-bold">Generated ESG Overview</div>
+                    <div class="text-muted small">Exported with GRI mapping</div>
+                  </div>
+                  <div class="text-muted small">3h</div>
+                </div>
+                <div class="activity-item">
+                  <div class="a-icon" style="background: rgba(25,135,84,.12); color: var(--primary)"><i class="bi bi-shield-check"></i></div>
+                  <div>
+                    <div class="fw-bold">Closed compliance evidence gap</div>
+                    <div class="text-muted small">Uploaded policy artifacts</div>
+                  </div>
+                  <div class="text-muted small">1d</div>
+                </div>
+                <div class="activity-item">
+                  <div class="a-icon" style="background: rgba(13,110,253,.10); color: var(--blue)"><i class="bi bi-people"></i></div>
+                  <div>
+                    <div class="fw-bold">Scheduled CSR training</div>
+                    <div class="text-muted small">Invited 180 employees</div>
+                  </div>
+                  <div class="text-muted small">2d</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Certificates</div>
+                <div class="fw-bold" style="font-size:16px">Verified learning</div>
+              </div>
+              <span class="badge"><i class="bi bi-award me-1" style="color: var(--warning)"></i>4</span>
+            </div>
+
+            <div class="mt-3 d-flex flex-column gap-2">
+              <div class="cert-item p-3 glass rounded-3" style="border:1px solid var(--border)">
+                <div class="d-flex justify-content-between"><div class="fw-bold">ESG Reporting Mastery</div><span class="badge bg-success bg-opacity-10 text-success border">Active</span></div>
+                <div class="text-muted small mt-1">Issued: 2026-03</div>
+              </div>
+              <div class="cert-item p-3 glass rounded-3" style="border:1px solid var(--border)">
+                <div class="d-flex justify-content-between"><div class="fw-bold">Carbon Accounting</div><span class="badge bg-primary bg-opacity-10 text-primary border">Active</span></div>
+                <div class="text-muted small mt-1">Issued: 2026-02</div>
+              </div>
+              <div class="cert-item p-3 glass rounded-3" style="border:1px solid var(--border)">
+                <div class="d-flex justify-content-between"><div class="fw-bold">Governance & Audit Evidence</div><span class="badge bg-warning bg-opacity-10 text-warning border">Renewal</span></div>
+                <div class="text-muted small mt-1">Due: 2026-09</div>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted fw-bold">Achievements</div>
+                  <div class="fw-bold" style="font-size:16px">Badges and rewards</div>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 mt-2">
+                <div class="mini-card glass p-2 text-center rounded-3" style="border:1px solid var(--border); width: 140px">
+                  <div class="mini-icon" style="color: var(--primary)"><i class="bi bi-leaf-fill"></i></div>
+                  <div class="fw-bold">Carbon Champion</div>
+                </div>
+                <div class="mini-card glass p-2 text-center rounded-3" style="border:1px solid var(--border); width: 140px">
+                  <div class="mini-icon" style="color: var(--secondary)"><i class="bi bi-heart-fill"></i></div>
+                  <div class="fw-bold">CSR Advocate</div>
+                </div>
+                <div class="mini-card glass p-2 text-center rounded-3" style="border:1px solid var(--border); width: 140px">
+                  <div class="mini-icon" style="color: var(--blue)"><i class="bi bi-shield-check"></i></div>
+                  <div class="fw-bold">Governance Guardian</div>
+                </div>
+                <div class="mini-card glass p-2 text-center rounded-3" style="border:1px solid var(--border); width: 140px">
+                  <div class="mini-icon" style="color: var(--warning)"><i class="bi bi-trophy-fill"></i></div>
+                  <div class="fw-bold">Top Team</div>
+                </div>
+              </div>
+
+              <button class="btn btn-eco w-100 mt-3" onclick="alert('Profile reviewed (demo).')"><i class="bi bi-check2-circle me-2"></i>Validate Progress</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/profile.js"></script>
+
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const hamburger = document.getElementById('hamburger');
+    if(hamburger){ hamburger.addEventListener('click', ()=> sidebar.classList.toggle('show')); }
+    document.addEventListener('click', (e)=>{
+      if(window.innerWidth <= 767.98 && sidebar.classList.contains('show')){
+        if(!sidebar.contains(e.target) && !hamburger.contains(e.target)) sidebar.classList.remove('show');
+      }
+    });
+    const saved = localStorage.getItem('ecos_theme');
+    if(saved === 'dark'){
+      document.body.classList.remove('theme-light');
+      document.body.classList.add('theme-dark');
+    }
+    const themeToggle = document.getElementById('themeToggle');
+    if(themeToggle){
+      themeToggle.addEventListener('click', ()=>{
+        const isDark = document.body.classList.toggle('theme-dark');
+        document.body.classList.toggle('theme-light', !isDark);
+        localStorage.setItem('ecos_theme', isDark ? 'dark' : 'light');
+      });
+    }
+  </script>
+</body>
+</html>
+

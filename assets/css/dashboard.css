@@ -1,0 +1,45 @@
+/* EcoSphere - Dashboard Page */
+
+.leaderboard-list .dot{ width:10px; height:10px; border-radius:999px; display:inline-block; }
+.rank{
+  width:28px; height:28px;
+  border-radius:12px;
+  display:grid; place-items:center;
+  font-weight:900;
+  border:1px solid var(--border);
+}
+
+.activity-list .activity-item{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.activity-list .activity-item:last-child{ border-bottom: none; }
+.a-icon{
+  width:42px; height:42px;
+  border-radius:16px;
+  display:grid; place-items:center;
+  border:1px solid var(--border);
+}
+
+.notif-item{
+  display:flex;
+  align-items:flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.notif-item:last-child{ border-bottom: none; }
+.notif-badge{
+  width:42px; height:42px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  display:grid; place-items:center;
+}
+
+canvas{ width: 100% !important; height: 100% !important; }
+
+

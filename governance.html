@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en" class="h-100">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoSphere | Governance</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/governance.css" />
+</head>
+<body class="theme-light">
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">🌿</div>
+          <div class="brand-title">
+            <strong>EcoSphere</strong>
+            <span>ESG Management</span>
+          </div>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <a href="dashboard.html" data-nav="dashboard"><span class="nav-icon"><i class="bi bi-speedometer2"></i></span>Dashboard</a>
+          <a href="environment.html" data-nav="environment"><span class="nav-icon"><i class="bi bi-droplet-half"></i></span>Environmental</a>
+          <a href="social.html" data-nav="social"><span class="nav-icon"><i class="bi bi-people"></i></span>Social</a>
+          <a class="active" href="governance.html" data-nav="governance"><span class="nav-icon"><i class="bi bi-shield-lock"></i></span>Governance</a>
+          <a href="gamification.html" data-nav="gamification"><span class="nav-icon"><i class="bi bi-trophy"></i></span>Gamification</a>
+          <a href="reports.html" data-nav="reports"><span class="nav-icon"><i class="bi bi-file-earmark-text"></i></span>Reports</a>
+          <a href="profile.html" data-nav="profile"><span class="nav-icon"><i class="bi bi-person-badge"></i></span>Profile</a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="#" class="text-decoration-none">
+            <span class="d-flex align-items-center gap-2">
+              <span class="nav-icon" style="width:34px;height:34px"><i class="bi bi-box-arrow-right"></i></span>
+              <span>Logout</span>
+            </span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="bi bi-list"></i></button>
+          <div class="company">
+            <div class="small-logo" aria-hidden="true"></div>
+            <div class="company-text">
+              <strong>Northwind ESG</strong>
+              <span>Governance & compliance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+          <div class="search">
+            <i class="bi bi-search search-icon"></i>
+            <input type="search" class="form-control" placeholder="Search policies, audits, compliance..." />
+          </div>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode"><i class="bi bi-moon-stars-fill"></i></button>
+          <div class="dropdown">
+            <button class="btn btn-soft d-flex align-items-center gap-2 dropdown-toggle" data-bs-toggle="dropdown"><i class="bi bi-person-circle"></i><span class="d-none d-md-inline">A. Johnson</span></button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+              <li><a class="dropdown-item" href="reports.html">Exports</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Sign out</a></li>
+            </ul>
+          </div>
+          <div class="ms-2">
+            <div class="rounded-circle" style="width:40px;height:40px; border:1px solid var(--border); background: rgba(255,255,255,.35); display:grid; place-items:center;">
+              <i class="bi bi-person-fill" style="color: var(--primary)"></i>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="page">
+        <div class="page-header">
+          <div>
+            <h1>Governance</h1>
+            <p>Policy management, audit evidence and compliance timeline with status badges.</p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap justify-content-end">
+            <button class="btn btn-soft"><i class="bi bi-download me-2"></i>Export</button>
+            <button class="btn btn-eco"><i class="bi bi-plus-lg me-2"></i>New Audit</button>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: repeat(4, minmax(0,1fr));">
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="small text-muted fw-bold">Policies</div>
+                <div class="fw-bold" style="font-size:26px"><span class="counter" data-count="28">0</span><span style="font-size:14px; font-weight:900"> active</span></div>
+              </div>
+              <div class="badge"><i class="bi bi-file-earmark-text" style="color: var(--blue)"></i></div>
+            </div>
+            <div class="mt-2 text-muted small">Reviewed quarterly</div>
+          </div>
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="small text-muted fw-bold">Audits</div>
+                <div class="fw-bold" style="font-size:26px"><span class="counter" data-count="9">0</span><span style="font-size:14px; font-weight:900"> running</span></div>
+              </div>
+              <div class="badge"><i class="bi bi-shield-check" style="color: var(--primary)"></i></div>
+            </div>
+            <div class="mt-2 text-muted small">Evidence system linked</div>
+          </div>
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="small text-muted fw-bold">Compliance Issues</div>
+                <div class="fw-bold" style="font-size:26px"><span class="counter" data-count="6">0</span><span style="font-size:14px; font-weight:900"> open</span></div>
+              </div>
+              <div class="badge"><i class="bi bi-exclamation-triangle" style="color: var(--warning)"></i></div>
+            </div>
+            <div class="mt-2 text-muted small">Resolved by owners</div>
+          </div>
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between">
+              <div>
+                <div class="small text-muted fw-bold">Acknowledgements</div>
+                <div class="fw-bold" style="font-size:26px"><span class="counter" data-count="214">0</span><span style="font-size:14px; font-weight:900"> completed</span></div>
+              </div>
+              <div class="badge"><i class="bi bi-check2-circle" style="color: var(--secondary)"></i></div>
+            </div>
+            <div class="mt-2 text-muted small">Employees signed policies</div>
+          </div>
+        </div>
+
+        <div class="grid mt-3" style="grid-template-columns: 1fr 1fr;">
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Policy List</div>
+                <div class="fw-bold" style="font-size:16px">Latest versions</div>
+              </div>
+              <button class="btn btn-soft btn-sm" onclick="alert('Policy list exported (demo).')"><i class="bi bi-share me-1"></i>Export</button>
+            </div>
+            <div class="table-wrap mt-2">
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Policy</th>
+                    <th>Owner</th>
+                    <th class="text-end">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>ESG Reporting</td><td>Governance</td><td class="text-end"><span class="badge bg-success bg-opacity-10 text-success border">Active</span></td></tr>
+                  <tr><td>Code of Conduct</td><td>Legal</td><td class="text-end"><span class="badge bg-primary bg-opacity-10 text-primary border">Active</span></td></tr>
+                  <tr><td>Data Privacy</td><td>Security</td><td class="text-end"><span class="badge bg-warning bg-opacity-10 text-warning border">Review</span></td></tr>
+                  <tr><td>Supplier Ethics</td><td>Procurement</td><td class="text-end"><span class="badge bg-success bg-opacity-10 text-success border">Active</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Audit List</div>
+                <div class="fw-bold" style="font-size:16px">Evidence & findings</div>
+              </div>
+              <span class="badge"><i class="bi bi-card-list me-1" style="color: var(--secondary)"></i>Q3</span>
+            </div>
+            <div class="table-wrap mt-2">
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Audit</th>
+                    <th>Area</th>
+                    <th class="text-end">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Q3 ESG Review</td><td>Reporting</td><td class="text-end"><span class="badge bg-success bg-opacity-10 text-success border">Passed</span></td></tr>
+                  <tr><td>Security Evidence</td><td>Privacy</td><td class="text-end"><span class="badge bg-warning bg-opacity-10 text-warning border">In review</span></td></tr>
+                  <tr><td>Supplier Checks</td><td>Ethics</td><td class="text-end"><span class="badge bg-success bg-opacity-10 text-success border">Passed</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid mt-3" style="grid-template-columns: 1fr;">
+          <div class="card glass p-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <div class="small text-muted fw-bold">Compliance Issues</div>
+                <div class="fw-bold" style="font-size:16px">Timeline</div>
+              </div>
+              <span class="badge"><i class="bi bi-clock-history me-1" style="color: var(--blue)"></i>Updated</span>
+            </div>
+
+            <div class="timeline mt-3">
+              <div class="t-item">
+                <div class="t-dot success"><i class="bi bi-check2-circle"></i></div>
+                <div class="t-content">
+                  <div class="d-flex justify-content-between"><div class="fw-bold">Policy evidence verified</div><div class="text-muted small">2 days ago</div></div>
+                  <div class="text-muted small">Missing documents uploaded for ESG reporting module.</div>
+                  <div class="mt-2"><span class="status-badge success">Resolved</span></div>
+                </div>
+              </div>
+
+              <div class="t-item">
+                <div class="t-dot warning"><i class="bi bi-exclamation-triangle"></i></div>
+                <div class="t-content">
+                  <div class="d-flex justify-content-between"><div class="fw-bold">Privacy control gap</div><div class="text-muted small">5 days ago</div></div>
+                  <div class="text-muted small">Owner assigned to update retention schedules with new legal guidance.</div>
+                  <div class="mt-2"><span class="status-badge warning">In progress</span></div>
+                </div>
+              </div>
+
+              <div class="t-item">
+                <div class="t-dot danger"><i class="bi bi-x-circle"></i></div>
+                <div class="t-content">
+                  <div class="d-flex justify-content-between"><div class="fw-bold">Supplier ethics evidence missing</div><div class="text-muted small">1 week ago</div></div>
+                  <div class="text-muted small">Procurement requested remediation from 2 vendors.</div>
+                  <div class="mt-2"><span class="status-badge danger">Action required</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-muted small mt-3">Every timeline item links to evidence packs and audit-ready documentation.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/governance.js"></script>
+
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const hamburger = document.getElementById('hamburger');
+    if(hamburger){ hamburger.addEventListener('click', ()=> sidebar.classList.toggle('show')); }
+    document.addEventListener('click', (e)=>{
+      if(window.innerWidth <= 767.98 && sidebar.classList.contains('show')){
+        if(!sidebar.contains(e.target) && !hamburger.contains(e.target)) sidebar.classList.remove('show');
+      }
+    });
+    const saved = localStorage.getItem('ecos_theme');
+    if(saved === 'dark'){
+      document.body.classList.remove('theme-light');
+      document.body.classList.add('theme-dark');
+    }
+    const themeToggle = document.getElementById('themeToggle');
+    if(themeToggle){
+      themeToggle.addEventListener('click', ()=>{
+        const isDark = document.body.classList.toggle('theme-dark');
+        document.body.classList.toggle('theme-light', !isDark);
+        localStorage.setItem('ecos_theme', isDark ? 'dark' : 'light');
+      });
+    }
+  </script>
+</body>
+</html>
+

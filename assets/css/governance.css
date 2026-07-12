@@ -1,0 +1,55 @@
+/* EcoSphere - Governance Page */
+
+timeline{}
+
+.timeline{
+  position:relative;
+  padding-left: 14px;
+}
+
+.timeline::before{
+  content:"";
+  position:absolute;
+  left: 15px;
+  top: 8px;
+  bottom: 8px;
+  width:2px;
+  background: rgba(100,116,139,.20);
+}
+
+.t-item{
+  position:relative;
+  display:flex;
+  gap: 14px;
+  padding: 14px 0;
+}
+
+.t-dot{
+  width: 34px;
+  height: 34px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  display:grid;
+  place-items:center;
+  background: rgba(255,255,255,.35);
+}
+body.theme-dark .t-dot{ background: rgba(17,24,39,.55); }
+
+.t-dot.success{ color: var(--primary); }
+.t-dot.warning{ color: var(--warning); }
+.t-dot.danger{ color: var(--danger); }
+
+.status-badge{
+  display:inline-flex;
+  align-items:center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border:1px solid var(--border);
+  font-weight: 800;
+  font-size: 12px;
+}
+.status-badge.success{ background: rgba(25,135,84,.12); color: var(--primary); border-color: rgba(25,135,84,.22);} 
+.status-badge.warning{ background: rgba(255,193,7,.14); color: var(--warning); border-color: rgba(255,193,7,.22);} 
+.status-badge.danger{ background: rgba(220,53,69,.14); color: var(--danger); border-color: rgba(220,53,69,.22);} 
+
+

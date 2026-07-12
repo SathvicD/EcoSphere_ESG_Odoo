@@ -1,0 +1,11 @@
+/* EcoSphere - Reports Page */
+
+.form-select.glass, .form-control.glass{
+  background: rgba(255,255,255,.30) !important;
+}
+body.theme-dark .form-select.glass, body.theme-dark .form-control.glass{
+  background: rgba(17,24,39,.52) !important;
+}
+
+canvas{ width: 100% !important; height: 100% !important; }
+

@@ -1,0 +1,7 @@
+/* EcoSphere - Social Page */
+
+body.theme-light .page-header h1{ color: #0b2f4a; }
+body.theme-dark .page-header h1{ color: #bfdbfe; }
+
+canvas{ width: 100% !important; height: 100% !important; }
+

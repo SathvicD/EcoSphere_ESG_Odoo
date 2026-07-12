@@ -1,0 +1,144 @@
+/* EcoSphere - Login Page */
+
+.login-shell{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 0;
+}
+
+.login-left{
+  padding: 30px;
+  background:
+    radial-gradient(900px 420px at 10% 5%, rgba(32,201,151,.22), transparent 60%),
+    radial-gradient(600px 380px at 70% 10%, rgba(13,110,253,.15), transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,.20), rgba(255,255,255,.0));
+}
+
+.login-brand{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.login-brand .logo{
+  width: 52px; height: 52px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 30% 30%, rgba(32,201,151,.9), rgba(25,135,84,.35) 60%, rgba(13,110,253,.18));
+  display:grid;
+  place-items:center;
+  box-shadow: 0 18px 40px rgba(25,135,84,.22);
+  border:1px solid rgba(255,255,255,.35);
+  font-size: 22px;
+}
+
+.login-brand .title{ font-weight: 900; font-size: 18px; }
+.login-brand .subtitle{ color: var(--muted); font-size: 13px; margin-top: 2px; }
+
+.login-hero h2{ margin-top: 20px; font-size: 28px; font-weight: 900; letter-spacing: .2px; }
+.login-hero .lead{ color: var(--muted); max-width: 560px; }
+
+.hero-illustration{
+  height: 260px;
+  position:relative;
+  border-radius: 26px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,.12));
+  overflow:hidden;
+  box-shadow: var(--shadow-soft);
+  margin-top: 12px;
+}
+
+.hero-illustration .gridlines{
+  position:absolute; inset:-60px;
+  background:
+    linear-gradient(to right, rgba(32,201,151,.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13,110,253,.18) 1px, transparent 1px);
+  background-size: 44px 44px;
+  transform: rotate(-8deg);
+  opacity: .35;
+}
+
+.orb{
+  position:absolute;
+  border-radius: 999px;
+  filter: blur(.3px);
+  opacity: .95;
+}
+.orb-1{ width: 170px; height: 170px; left: 22px; top: 30px; background: radial-gradient(circle at 30% 30%, rgba(32,201,151,.95), rgba(32,201,151,.18) 60%, transparent 70%); }
+.orb-2{ width: 130px; height: 130px; right: 60px; top: 28px; background: radial-gradient(circle at 30% 30%, rgba(13,110,253,.85), rgba(13,110,253,.16) 60%, transparent 72%); }
+.orb-3{ width: 210px; height: 210px; left: 120px; bottom: -60px; background: radial-gradient(circle at 30% 30%, rgba(25,135,84,.9), rgba(25,135,84,.16) 62%, transparent 70%); }
+
+.leaf{
+  position:absolute;
+  width: 120px; height: 60px;
+  background: linear-gradient(90deg, rgba(32,201,151,.9), rgba(25,135,84,.45));
+  border-radius: 80px 80px 80px 10px;
+  transform: rotate(16deg);
+  opacity: .65;
+  filter: blur(.2px);
+}
+.leaf-1{ left: 22px; bottom: 26px; transform: rotate(-12deg); }
+.leaf-2{ right: 18px; bottom: 56px; transform: rotate(18deg); opacity:.55; }
+
+.feature-list{
+  margin-top: 22px;
+  display:grid;
+  gap: 10px;
+}
+.feature{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.30);
+}
+body.theme-dark .feature{ background: rgba(17,24,39,.45); }
+.feature i{ color: var(--primary); font-size: 18px; }
+.feature span{ font-weight: 650; color: var(--text); }
+
+.login-right{
+  padding: 30px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.login-card{
+  width: 100%;
+  max-width: 430px;
+  padding: 18px;
+  animation: fadeUp .6s ease both;
+}
+
+.login-card-header .login-badge{
+  display:inline-flex;
+  align-items:center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.30);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 12px;
+}
+body.theme-dark .login-card-header .login-badge{ background: rgba(17,24,39,.55); }
+
+.login-card h3{ font-weight: 900; }
+
+.login-card-footer{ font-size: 12px; }
+
+.login-mini-links{ margin-top: 12px; font-size: 12px; }
+
+/* Responsive */
+@media (max-width: 991.98px){
+  .login-shell{ grid-template-columns: 1fr; }
+  .login-left{ display:none; }
+  .login-right{ padding: 18px; }
+}
+

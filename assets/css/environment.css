@@ -1,0 +1,12 @@
+/* EcoSphere - Environmental Page */
+
+.goal-row{ margin-top: 0; }
+
+/* Page-specific subtle green tint */
+body.theme-light .page-header h1{ color: #0f3d2a; }
+body.theme-dark .page-header h1{ color: #d1fae5; }
+
+.badge{ user-select:none; }
+
+canvas{ width: 100% !important; height: 100% !important; }
+
