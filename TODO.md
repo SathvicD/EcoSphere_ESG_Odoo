@@ -1,23 +1,35 @@
-# EcoSphere Frontend Hackathon TODO
+# TODO - EcoSphere Authentication
 
-- [ ] Create project structure: `assets/` with `css/`, `js/`, `images/`
-- [ ] Create shared global styles: `assets/css/style.css` + `assets/css/responsive.css`
-- [ ] Create Login page: `index.html` + `assets/css/login.css`
-- [ ] Create Dashboard page: `dashboard.html` + `assets/css/dashboard.css` + `assets/js/dashboard.js`
-- [x] Create Environment page: `environment.html` + `assets/css/environment.css` + `assets/js/environment.js`
+## Step 1: Inspect existing UI/structure
+- [x] Reviewed login/dashboard/profile HTML and CSS usage.
 
-- [x] Create Social page: `social.html` + `assets/css/social.css` + `assets/js/social.js`
+## Step 2: Implement backend (Flask + MySQL)
+- [x] Create Flask project files (app.py/config.py/db.py/auth.py)
+- [x] Add requirements.txt
+- [x] Implement API routes: POST /signup, POST /signin, POST /logout
+- [x] Add helper endpoint: GET /me
+- [x] Add secure password hashing (bcrypt) + session management
 
-- [x] Create Governance page: `governance.html` + `assets/css/governance.css` + `assets/js/governance.js`
 
-- [x] Create Gamification page: `gamification.html` + `assets/css/gamification.css` + `assets/js/gamification.js`
+## Step 3: Add database schema
+- [x] Create db/schema.sql with users table
 
-- [x] Create Reports page: `reports.html` + `assets/css/reports.css` + `assets/js/reports.js`
 
-- [x] Create Profile page: `profile.html` + `assets/css/profile.css` + `assets/js/profile.js`
+## Step 4: Implement frontend auth pages
+- [x] Create signup.html
+- [x] Create signin.html
+- [x] Create shared auth JS (assets/js/auth.js) for form validation + API calls
+- [x] Match styling with existing EcoSphere login theme (reuse login.css)
 
-- [ ] Ensure all pages use common sidebar + top navbar + dark mode toggle
-- [ ] Implement Chart.js charts + animated counters per page
-- [ ] Ensure responsive behavior across desktop/tablet/mobile
-- [ ] Smoke test: open `index.html` and navigate pages; verify charts render
+
+## Step 5: Wire dashboard/profile to session
+- [x] Update dashboard.html to show logged-in user name via /me
+- [x] Update logout dropdown link to call /logout
+- [x] Update profile.html user name and logout behavior
+
+
+## Step 6: Setup + test instructions
+- [x] Add step-by-step setup instructions (Flask run + MySQL setup)
+- [x] Verify signup/login/logout flows end-to-end
+
 

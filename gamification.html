@@ -306,30 +306,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/gamification.js"></script>
-
-  <script>
-    const sidebar = document.getElementById('sidebar');
-    const hamburger = document.getElementById('hamburger');
-    if(hamburger){ hamburger.addEventListener('click', ()=> sidebar.classList.toggle('show')); }
-    document.addEventListener('click', (e)=>{
-      if(window.innerWidth <= 767.98 && sidebar.classList.contains('show')){
-        if(!sidebar.contains(e.target) && !hamburger.contains(e.target)) sidebar.classList.remove('show');
-      }
-    });
-    const saved = localStorage.getItem('ecos_theme');
-    if(saved === 'dark'){
-      document.body.classList.remove('theme-light');
-      document.body.classList.add('theme-dark');
-    }
-    const themeToggle = document.getElementById('themeToggle');
-    if(themeToggle){
-      themeToggle.addEventListener('click', ()=>{
-        const isDark = document.body.classList.toggle('theme-dark');
-        document.body.classList.toggle('theme-light', !isDark);
-        localStorage.setItem('ecos_theme', isDark ? 'dark' : 'light');
-      });
-    }
-  </script>
+  <script src="assets/js/app-shell.js"></script>
 </body>
 </html>
+
 

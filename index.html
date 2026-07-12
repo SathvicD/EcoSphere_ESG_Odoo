@@ -97,12 +97,23 @@
   </div>
 
   <script>
-    // Lightweight demo: redirect to dashboard on submit
-    document.getElementById('loginForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      window.location.href = 'dashboard.html';
+    // Redirect login.html demo to real Sign In page.
+    // This preserves your existing landing page styling.
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('loginForm');
+      if(form){
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          window.location.href = 'signin.html';
+        });
+      } else {
+        // fallback
+        const btn = document.querySelector('button[type="submit"]');
+        if(btn){ btn.addEventListener('click', (e)=>{ e.preventDefault(); window.location.href='signin.html'; }); }
+      }
     });
   </script>
+
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

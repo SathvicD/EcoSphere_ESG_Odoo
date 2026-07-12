@@ -225,36 +225,8 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="assets/js/environment.js"></script>
-
-  <script>
-    const sidebar = document.getElementById('sidebar');
-    const hamburger = document.getElementById('hamburger');
-    if(hamburger){ hamburger.addEventListener('click', ()=> sidebar.classList.toggle('show')); }
-    document.addEventListener('click', (e)=>{
-      if(window.innerWidth <= 767.98 && sidebar.classList.contains('show')){
-        if(!sidebar.contains(e.target) && !hamburger.contains(e.target)) sidebar.classList.remove('show');
-      }
-    });
-    const saved = localStorage.getItem('ecos_theme');
-    if(saved === 'dark'){
-      document.body.classList.remove('theme-light');
-      document.body.classList.add('theme-dark');
-    }
-    const themeToggle = document.getElementById('themeToggle');
-    if(themeToggle){
-      themeToggle.addEventListener('click', ()=>{
-        const isDark = document.body.classList.toggle('theme-dark');
-        document.body.classList.toggle('theme-light', !isDark);
-        localStorage.setItem('ecos_theme', isDark ? 'dark' : 'light');
-      });
-    }
-
-    const revealEls = document.querySelectorAll('.reveal');
-    const obs = new IntersectionObserver((entries)=>{
-      for(const ent of entries){ if(ent.isIntersecting){ ent.target.classList.add('in'); obs.unobserve(ent.target); } }
-    }, {threshold: .15});
-    revealEls.forEach(el=>obs.observe(el));
-  </script>
+  <script src="assets/js/app-shell.js"></script>
 </body>
 </html>
+
 

@@ -1,0 +1,11 @@
+/* Auth pages tweaks to match EcoSphere login theme */
+
+.invalid-feedback{
+  font-size: 12px;
+}
+
+/* Make invalid feedback area consistent height */
+[data-err-for]{
+  min-height: 16px;
+}
+

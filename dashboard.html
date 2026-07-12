@@ -101,13 +101,13 @@
           <div class="dropdown">
             <button class="btn btn-soft d-flex align-items-center gap-2 dropdown-toggle" data-bs-toggle="dropdown">
               <i class="bi bi-person-circle"></i>
-              <span class="d-none d-md-inline">A. Johnson</span>
+              <span class="d-none d-md-inline" data-user-name>A. Johnson</span>
             </button>
             <ul class="dropdown-menu dropdown-menu-end">
               <li><a class="dropdown-item" href="profile.html">Profile</a></li>
               <li><a class="dropdown-item" href="reports.html">Exports</a></li>
               <li><hr class="dropdown-divider" /></li>
-              <li><a class="dropdown-item" href="#">Sign out</a></li>
+              <li><a class="dropdown-item" href="#" data-logout>Sign out</a></li>
             </ul>
           </div>
 
@@ -396,45 +396,8 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
   <script src="assets/js/dashboard.js"></script>
-  <script>
-    // Shared nav highlight + theme toggle
-    const sidebar = document.getElementById('sidebar');
-    const hamburger = document.getElementById('hamburger');
-    if(hamburger){
-      hamburger.addEventListener('click', ()=> sidebar.classList.toggle('show'));
-    }
-
-    // Close sidebar when clicking outside (mobile)
-    document.addEventListener('click', (e)=>{
-      if(window.innerWidth <= 767.98 && sidebar.classList.contains('show')){
-        if(!sidebar.contains(e.target) && !hamburger.contains(e.target)) sidebar.classList.remove('show');
-      }
-    });
-
-    const saved = localStorage.getItem('ecos_theme');
-    if(saved === 'dark'){
-      document.body.classList.remove('theme-light');
-      document.body.classList.add('theme-dark');
-    }
-
-    const themeToggle = document.getElementById('themeToggle');
-    if(themeToggle){
-      themeToggle.addEventListener('click', ()=>{
-        const isDark = document.body.classList.toggle('theme-dark');
-        document.body.classList.toggle('theme-light', !isDark);
-        localStorage.setItem('ecos_theme', isDark ? 'dark' : 'light');
-      });
-    }
-
-    // Reveal animations
-    const revealEls = document.querySelectorAll('.reveal');
-    const obs = new IntersectionObserver((entries)=>{
-      for(const ent of entries){
-        if(ent.isIntersecting){ ent.target.classList.add('in'); obs.unobserve(ent.target);} 
-      }
-    }, {threshold: .15});
-    revealEls.forEach(el=>obs.observe(el));
-  </script>
+  <script src="assets/js/app-shell.js"></script>
 </body>
 </html>
+
 
